@@ -1,0 +1,1 @@
+2026-12-19 | M0 | repo tree matches the guide; python -m viewer.life_app opens a 900x600 random grid window; live-cell count differs per run | none
